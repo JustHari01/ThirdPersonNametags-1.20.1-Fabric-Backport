@@ -1,0 +1,21 @@
+plugins {
+    id 'fabric-loom' version '1.13.6'
+}
+group = 'me.mubioh'
+version = project.mod_version
+base { archivesName = 'thirdpersonnametags' }
+repositories {
+    exclusiveContent { forRepository { maven { url 'https://maven.shedaniel.me/' } }; filter { includeGroup 'me.shedaniel.cloth' } }
+    exclusiveContent { forRepository { maven { url 'https://maven.terraformersmc.com/releases/' } }; filter { includeGroup 'com.terraformersmc' } }
+    mavenCentral()
+}
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+
+}
+tasks.withType(JavaCompile).configureEach { options.release=17 }
+jar { from 'LICENSE' }

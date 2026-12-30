@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "thirdpersonnametags",
+  "version": "1.0.0+1.20.1-unofficial.1",
+  "name": "Third Person Nametags (UNOFFICIAL)",
+  "description": "Show your own nametag in third person when the HUD is visible.",
+  "authors": [
+    "Mubioh"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/ThirdPersonNametags-1.20.1-Fabric-Backport"
+  },
+  "license": "MIT",
+  "icon": "assets/thirdpersonnametags/icon.png",
+  "environment": "client",
+  "mixins": [
+    "thirdpersonnametags.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}
