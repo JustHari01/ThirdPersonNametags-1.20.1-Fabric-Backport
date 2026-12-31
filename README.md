@@ -8,4 +8,3 @@ The [upstream source](https://github.com/Mubioh/ThirdPersonNametags/tree/137542e
 
 Use JDK 21 and Gradle 8.14.3. Run `gradle build` and use the remapped JAR in build/libs. Target bytecode is Java 17. Install with Fabric Loader 0.16.14 or later.
 
-AI tools assisted with porting, tests and documentation.
